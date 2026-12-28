@@ -1,3 +1,5 @@
+// Copyright © 2026 김진욱 (Jinuk Kim). All rights reserved.  
+
 const int ledPin = 12;    // 졸음 감지 시 켤 LED 핀 번호
 const int speakerPin = 8; // 하품 감지 시 울릴 부저 핀 번호
 

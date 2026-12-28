@@ -1,3 +1,5 @@
+# Copyright © 2026 김진욱 (Jinuk Kim). All rights reserved.  
+
 import cv2
 import mediapipe as mp
 import serial
