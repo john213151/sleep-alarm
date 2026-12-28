@@ -1,5 +1,5 @@
 # sleep-alarm
-Copyright (c) 2026 김진욱. All rights reserved.
+
 ```text
 .
 └── sleep-alarm
@@ -17,3 +17,9 @@ Copyright (c) 2026 김진욱. All rights reserved.
 4 directories, 8 files
 ```
 
+## License & Copyright
+Copyright © 2026 김진욱 (Jinuk Kim). All rights reserved.  
+All source code, hardware designs, and demonstration media in this repository are the intellectual property of the author. 
+Unauthorized reproduction or commercial use is strictly prohibited.
+
+Contact: [fryders.warth@gmail.com]
