@@ -1,5 +1,5 @@
 # sleep-alarm
-
+Copyright (c) 2026 김진욱. All rights reserved.
 ```text
 .
 └── sleep-alarm
