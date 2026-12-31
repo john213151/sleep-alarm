@@ -18,10 +18,4 @@
 ```
 
 ## License & Copyright
-Copyright © 2026 김진욱 (Jinuk Kim). All rights reserved.  
-All source code, hardware designs, and demonstration media in this repository are the intellectual property of the author. 
-Unauthorized reproduction or commercial use is strictly prohibited.
-
-
-Contact: fryders.warth [at] gmail [dot] com
-
+Copyright © 2026 john213151. All rights reserved.  
